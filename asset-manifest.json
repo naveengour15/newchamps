@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/newchamps/static/css/main.0c43a999.css",
+    "main.js": "/newchamps/static/js/main.cd6d83e4.js",
+    "static/media/yoga-12.jpg": "/newchamps/static/media/yoga-12.670600a930fd5bb964b1.jpg",
+    "static/media/yoga-13.jpg": "/newchamps/static/media/yoga-13.fed499e3ebc8ff2961e9.jpg",
+    "static/media/yoga-7.jpg": "/newchamps/static/media/yoga-7.50945689d54296a66702.jpg",
+    "static/media/yoga-2.jpg": "/newchamps/static/media/yoga-2.f5c988242d4773f410df.jpg",
+    "static/media/yoga-1.jpg": "/newchamps/static/media/yoga-1.ddec56c37b0b8ad41582.jpg",
+    "static/media/yoga-logo.png": "/newchamps/static/media/yoga-logo.b23a131987df1fe7ef15.png",
+    "static/media/yoga-14.jpg": "/newchamps/static/media/yoga-14.34ee0ef391b65b199c15.jpg",
+    "static/media/yoga-11.jpg": "/newchamps/static/media/yoga-11.a7f6761dd1c9b3e61e25.jpg",
+    "static/media/yoga-9.jpg": "/newchamps/static/media/yoga-9.c35f3f292c003da410b5.jpg",
+    "static/media/yoga-4.jpg": "/newchamps/static/media/yoga-4.8be96f606fcc926586b2.jpg",
+    "static/media/yoga-10.jpg": "/newchamps/static/media/yoga-10.436779d0d7319b5a2615.jpg",
+    "index.html": "/newchamps/index.html",
+    "main.0c43a999.css.map": "/newchamps/static/css/main.0c43a999.css.map",
+    "main.cd6d83e4.js.map": "/newchamps/static/js/main.cd6d83e4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0c43a999.css",
+    "static/js/main.cd6d83e4.js"
+  ]
+}
